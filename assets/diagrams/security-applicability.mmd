@@ -1,0 +1,8 @@
+flowchart TD
+    Port["Port or service observation"] --> Metadata["Product, component, version, platform, configuration"]
+    Metadata --> Known{"Required evidence known?"}
+    Known -->|no| Unknown["Applicability unresolved; no confirmed CVEs"]
+    Known -->|yes| Compare["Compare authoritative affected conditions"]
+    Compare --> Match{"Conditions match?"}
+    Match -->|no| NotShown["This advisory not established as applicable"]
+    Match -->|yes| Review["Candidate applicability; authorized verification still needed"]

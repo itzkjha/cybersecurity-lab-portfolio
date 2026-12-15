@@ -1,0 +1,3 @@
+PASS: original message signature accepted (exit 0)
+PASS: modified message signature rejected (exit 255)
+Disposable credentials removed when this demonstration exits.

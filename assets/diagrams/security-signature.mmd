@@ -1,0 +1,9 @@
+flowchart LR
+    Key["Disposable private key"] --> Sign["Sign original message in portfolio-demo namespace"]
+    Msg["Synthetic message"] --> Sign
+    Sign --> Sig["Detached signature"]
+    Pub["Trusted allowed_signers public key + identity"] --> Verify["ssh-keygen -Y verify"]
+    Sig --> Verify
+    Msg --> Verify
+    Verify --> Good["Original accepted"]
+    Changed["Modified message; same signature"] --> Bad["Verification rejected"]

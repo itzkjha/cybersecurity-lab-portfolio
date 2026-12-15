@@ -1,0 +1,5 @@
+flowchart LR
+    Note["Original benign bytes + length prefix"] --> Bits["Most-significant-bit-first bit stream"]
+    Bits --> Embed["Replace low bit of synthetic pixel bytes"]
+    Embed --> Extract["Read low bits in the same order"]
+    Extract --> Check["Reassemble bytes; assert payload equality"]

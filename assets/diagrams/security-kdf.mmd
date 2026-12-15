@@ -1,0 +1,9 @@
+flowchart TD
+    P["Same synthetic input bytes"] --> A["PBKDF2-HMAC-SHA256; salt A; 10000 iterations"]
+    P --> B["PBKDF2-HMAC-SHA256; salt B; 10000 iterations"]
+    A --> KA["Derived bytes A"]
+    B --> KB["Derived bytes B"]
+    KA --> Diff["Assert A differs from B"]
+    KB --> Diff
+    A --> Repeat["Repeat same input and salt A"]
+    Repeat --> Equal["compare_digest verifies equality"]
