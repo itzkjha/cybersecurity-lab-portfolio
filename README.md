@@ -1,5 +1,7 @@
 # Cybersecurity Lab Portfolio
 
+[![Verify](https://github.com/itzkjha/cybersecurity-lab-portfolio/actions/workflows/verify.yml/badge.svg)](https://github.com/itzkjha/cybersecurity-lab-portfolio/actions/workflows/verify.yml)
+
 **Security reasoning · Networking concepts · Python · OpenSSH**
 
 An educational portfolio by Krishna Jha for cybersecurity, networking and IT support roles. Six case studies connect small, reproducible observations to defensive decisions while stating what the evidence cannot prove.
@@ -25,7 +27,7 @@ Requires Python 3.9+; tests use only its standard library. OpenSSH signing instr
 python3 -m unittest discover -s tests -v
 ```
 
-Latest local verification recorded **six passing Python tests**. The separate disposable Ed25519 exercise accepted the original signature and rejected a modified message. See [verification](docs/verification.md) and [OpenSSH instructions](demonstrations/ssh-signing.md). Hosted CI has not run.
+Latest local verification recorded **six passing Python tests**. The separate disposable Ed25519 exercise accepted the original signature and rejected a modified message. See [verification](docs/verification.md) and [OpenSSH instructions](demonstrations/ssh-signing.md). [Hosted CI passed](https://github.com/itzkjha/cybersecurity-lab-portfolio/actions/runs/49538458271).
 
 ## Design and boundaries
 
